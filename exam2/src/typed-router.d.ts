@@ -108,6 +108,13 @@ declare module 'vue-router/auto-routes' {
       Record<never, never>,
       | never
     >,
+    '/vNumberInput': RouteRecordInfo<
+      '/vNumberInput',
+      '/vNumberInput',
+      Record<never, never>,
+      Record<never, never>,
+      | never
+    >,
     '/VTextFields': RouteRecordInfo<
       '/VTextFields',
       '/VTextFields',
@@ -225,6 +232,14 @@ declare module 'vue-router/auto-routes' {
     'src/pages/ToDoList.vue': {
       routes:
         | '/ToDoList'
+      views:
+        | never
+      pathParamNames:
+        | never
+    }
+    'src/pages/vNumberInput.vue': {
+      routes:
+        | '/vNumberInput'
       views:
         | never
       pathParamNames:
